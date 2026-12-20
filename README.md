@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Karan Mandhare — Software Engineering Intern, CS (AI & Data Science)" width="100%" />
+  <img src="./assets/banner.svg" alt="Karan Mandhare — Computer Science, AI & Data Science" width="100%" />
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@
         <strong>Pimpri Chinchwad University, Pune</strong> (Expected May 2028 · CGPA: <code>8.42/10.0</code> · Sem 4 SGPA: <code>9.24</code>).
       </p>
       <p>
-        Currently working as a <strong>Software Engineering Intern</strong> building production backend services and data workflows serving <strong>10,000+ daily active users</strong>. Outside work, I focus on applied <strong>Generative AI</strong>, grounded <strong>RAG architectures</strong>, <strong>computer vision</strong>, and reliable full-stack systems.
+        I am actively seeking <strong>internship opportunities</strong> in Software Engineering, AI/ML, and Data Science. My projects focus on applied <strong>Generative AI</strong>, grounded <strong>RAG architectures</strong>, <strong>computer vision</strong>, and reliable full-stack systems.
       </p>
       <p>
         <strong>Focus areas:</strong> Python &middot; Machine Learning &middot; Generative AI &middot; RAG &amp; Evaluation &middot; LangChain / LangGraph &middot; MCP &middot; Full-Stack Engineering
@@ -43,18 +43,6 @@
     </td>
   </tr>
 </table>
-
----
-
-## Experience
-
-**Software Engineering Intern, Enterprise Systems** &nbsp;|&nbsp; *University Production Portal*  
-<sub>Jan 2026 – Present &middot; Pune, India</sub>
-
-- Reduced database query latency from **180 ms to under 45 ms** through PostgreSQL schema design and SQL query tuning.
-- Cut production downtime by **40%** by implementing automated CI/CD pipelines with **GitHub Actions** and **Docker**.
-- Shipped backend services and data workflows in **Python**, **Java (Spring Boot)**, and **.NET** supporting **10,000+ daily active users**.
-- Built automated regression/unit test suites along with centralized logging and health monitoring to catch edge-case defects early.
 
 ---
 
@@ -118,7 +106,7 @@
   <tr>
     <td width="33%" valign="top">
       <strong>01 &middot; Systems First</strong>
-      <p>Start with clear data models, failure modes, and measurable bottlenecks — from PostgreSQL schema tuning to Kalman-filtered telemetry streams.</p>
+      <p>Start with clear data models, failure modes, and measurable bottlenecks — from relational schemas to Kalman-filtered telemetry streams.</p>
     </td>
     <td width="33%" valign="top">
       <strong>02 &middot; Evaluation-Driven AI</strong>
@@ -143,8 +131,12 @@
   <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karanMandhare&layout=compact&bg_color=0d1117&border_color=30363d&title_color=60a5fa&text_color=c9d1d9&langs_count=6" alt="Top Languages" />
 </p>
 
+<br/>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=karanMandhare&background=0d1117&border=30363d&ring=3b82f6&fire=60a5fa&currStreakNum=f0f6fc&sideNums=c9d1d9&currStreakLabel=60a5fa&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
+  <a href="mailto:karan.mandhare28@gmail.com">
+    <img src="./assets/connect-card.svg" alt="Open to Software & AI/ML Internships — Karan Mandhare" width="100%" />
+  </a>
 </p>
 
 ---
