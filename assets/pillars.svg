@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-label="Three pillars of expertise">
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111111"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </linearGradient>
+    <linearGradient id="barLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e5e5e5"/>
+      <stop offset="100%" stop-color="#3a3a3a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 01 -->
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="383" height="247" rx="12" fill="url(#cardGrad)" stroke="#222222" stroke-width="1"/>
+    <text x="328" y="88" text-anchor="end" font-family="'Helvetica Neue', Arial, sans-serif" font-size="84" font-weight="700" fill="#ffffff" fill-opacity="0.045">01</text>
+    <line x1="30" y1="36" x2="72" y2="36" stroke="url(#barLight)" stroke-width="2"/>
+    <text x="30" y="64" font-family="ui-monospace, Consolas, monospace" font-size="10.5" letter-spacing="2.4" fill="#737373">DISCIPLINE</text>
+    <text x="30" y="102" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="2" fill="#f5f5f5">DEVELOPMENT</text>
+    <line x1="30" y1="122" x2="352" y2="122" stroke="#1f1f1f" stroke-width="1"/>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#b3b3b3">
+      <text x="30" y="156">▸  Python</text>
+      <text x="30" y="182">▸  SQL &amp; Data Modeling</text>
+      <text x="30" y="208">▸  Java · Git · APIs</text>
+    </g>
+    <text x="30" y="232" font-family="ui-monospace, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#4f4f4f">CLEAN ARCHITECTURE</text>
+  </g>
+
+  <!-- Card 02 -->
+  <g transform="translate(408, 0)">
+    <rect x="0.5" y="0.5" width="383" height="247" rx="12" fill="url(#cardGrad)" stroke="#2a2a2a" stroke-width="1"/>
+    <text x="328" y="88" text-anchor="end" font-family="'Helvetica Neue', Arial, sans-serif" font-size="84" font-weight="700" fill="#ffffff" fill-opacity="0.06">02</text>
+    <line x1="30" y1="36" x2="72" y2="36" stroke="#f5f5f5" stroke-width="2"/>
+    <text x="30" y="64" font-family="ui-monospace, Consolas, monospace" font-size="10.5" letter-spacing="2.4" fill="#8c8c8c">CORE FOCUS</text>
+    <text x="30" y="102" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="2" fill="#ffffff">AI ENGINEERING</text>
+    <line x1="30" y1="122" x2="352" y2="122" stroke="#242424" stroke-width="1"/>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#d4d4d4">
+      <text x="30" y="156">▸  Generative AI &amp; LLMs</text>
+      <text x="30" y="182">▸  LangChain · RAG · FAISS</text>
+      <text x="30" y="208">▸  Gemini · Ollama · Eval</text>
+    </g>
+    <text x="30" y="232" font-family="ui-monospace, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#595959">GROUNDED SYSTEMS</text>
+  </g>
+
+  <!-- Card 03 -->
+  <g transform="translate(816, 0)">
+    <rect x="0.5" y="0.5" width="383" height="247" rx="12" fill="url(#cardGrad)" stroke="#222222" stroke-width="1"/>
+    <text x="328" y="88" text-anchor="end" font-family="'Helvetica Neue', Arial, sans-serif" font-size="84" font-weight="700" fill="#ffffff" fill-opacity="0.045">03</text>
+    <line x1="30" y1="36" x2="72" y2="36" stroke="url(#barLight)" stroke-width="2"/>
+    <text x="30" y="64" font-family="ui-monospace, Consolas, monospace" font-size="10.5" letter-spacing="2.4" fill="#737373">EXPLORATION</text>
+    <text x="30" y="102" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="2" fill="#f5f5f5">AGENTIC AI</text>
+    <line x1="30" y1="122" x2="352" y2="122" stroke="#1f1f1f" stroke-width="1"/>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#b3b3b3">
+      <text x="30" y="156">▸  LangGraph Workflows</text>
+      <text x="30" y="182">▸  Model Context Protocol</text>
+      <text x="30" y="208">▸  ML &amp; Data Science</text>
+    </g>
+    <text x="30" y="232" font-family="ui-monospace, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#4f4f4f">NEXT FRONTIER</text>
+  </g>
+</svg>
