@@ -112,20 +112,26 @@
 
 ---
 
-## Snapshot
+## How I Build
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <img src="./assets/photos/desk-clean.jpg" alt="Building AI and software systems" width="100%" /><br/>
-      <sub>Building AI pipelines &amp; backend services</sub>
+    <td width="33%" valign="top">
+      <strong>01 &middot; Systems First</strong>
+      <p>Start with clear data models, failure modes, and measurable bottlenecks — from PostgreSQL schema tuning to Kalman-filtered telemetry streams.</p>
     </td>
-    <td width="50%" align="center">
-      <img src="./assets/photos/meeting-clean.jpg" alt="Collaborating with engineering team" width="100%" /><br/>
-      <sub>Collaborating on product engineering &amp; design reviews</sub>
+    <td width="33%" valign="top">
+      <strong>02 &middot; Evaluation-Driven AI</strong>
+      <p>Treat LLM features like production software: prioritize retrieval quality, source grounding, deterministic fallbacks, and automated evaluation over prompts alone.</p>
+    </td>
+    <td width="33%" valign="top">
+      <strong>03 &middot; End-to-End Ownership</strong>
+      <p>Ship complete, maintainable slices — backend APIs, clean UIs, automated tests, CI/CD pipelines, and documentation anyone can run in minutes.</p>
     </td>
   </tr>
 </table>
+
+**Currently exploring:** &nbsp; `LangGraph` *(stateful multi-agent workflows)* &middot; `MCP` *(Model Context Protocol tool servers)* &middot; `LLM Evaluation` *(automated grounding &amp; benchmark suites)*
 
 ---
 
