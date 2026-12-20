@@ -1,190 +1,153 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/banner.svg" alt="Karan Mandhare — Software Engineering Intern, CS (AI & Data Science)" width="100%" />
+</p>
 
-<!-- ══════════════════ HERO BANNER (FULL-COLOR AURORA) ══════════════════ -->
-<a href="https://github.com/karanMandhare">
-  <img src="./assets/hero-aurora.svg" alt="Karan Mandhare — AI & Data Science Engineer" width="100%" />
-</a>
-
-<br/><br/>
-
-<!-- ══════════════════ ANIMATED ROLE TYPING RIBBON ══════════════════ -->
-<a href="https://github.com/karanMandhare">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=17&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Grounded+RAG+%26+Agentic+AI+Systems;Full-Stack+Engineer+%7C+Next.js+%C2%B7+Python+%C2%B7+Spring+Boot;Computer+Vision+%7C+YOLOv8+%26+Real-Time+Tracking;B.Tech+CS+(AI+%26+DS)+%C2%B7+Pimpri+Chinchwad+University+%C2%B7+2028" alt="Typing intro" />
-</a>
-
-<br/>
-
-<!-- ══════════════════ QUICK CONNECT BAR ══════════════════ -->
-<p>
+<p align="center">
   <a href="https://linkedin.com/in/karanmandhare/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="30" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="https://github.com/karanMandhare">
-    <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="30" />
+    <img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
   &nbsp;
   <a href="mailto:karan.mandhare28@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="30" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/karanMandhare/rag-studio">
-    <img src="https://img.shields.io/badge/Flagship-RAG%20Studio-06B6D4?style=for-the-badge&logo=langchain&logoColor=white" alt="RAG Studio" height="30" />
+    <img src="https://img.shields.io/badge/karan.mandhare28%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   &nbsp;
   <a href="https://github.com/karanMandhare?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-All%20Repos-7C3AED?style=for-the-badge&logo=rocket&logoColor=white" alt="All Repositories" height="30" />
+    <img src="https://img.shields.io/badge/Repositories-1D4ED8?style=flat-square&logo=git&logoColor=white" alt="Repositories" />
   </a>
 </p>
 
-<br/>
+---
 
-<!-- ══════════════════ 01 · PROFESSIONAL SUMMARY (CIRCULAR HEADSHOT) ══════════════════ -->
-<img src="./assets/summary-aurora.svg" alt="01 — Professional Summary with Karan Mandhare portrait" width="100%" />
+## About Me
 
-<br/><br/>
-
-<img src="./assets/divider-aurora.svg" alt="" width="100%" />
-
-<br/><br/>
-
-<!-- ══════════════════ 02 · EXPERIENCE & IMPACT (DESK PHOTO LEFT) ══════════════════ -->
-<img src="./assets/spotlight-experience.svg" alt="02 — Software Engineering Intern experience & measurable impact" width="100%" />
-
-<br/><br/>
-
-<img src="./assets/divider-aurora.svg" alt="" width="100%" />
-
-<br/><br/>
-
-<!-- ══════════════════ 03 · FEATURED PROJECTS (COLORFUL 2x2 BENTO) ══════════════════ -->
-<p align="left">
-  <img src="https://img.shields.io/badge/03%20%C2%B7%20FEATURED%20PROJECTS-0F172A?style=for-the-badge&labelColor=06B6D4&color=0F172A" alt="Featured Projects" />
-</p>
-
-<img src="./assets/projects-showcase.svg" alt="Featured Projects: RAG Studio, Forest Brew, Location Tracker, Sports Object Detection" width="100%" />
-
-<br/><br/>
-
-<!-- Direct clickable links to all flagship + additional ML/DSA repos -->
-<p>
-  <a href="https://github.com/karanMandhare/rag-studio">
-    <img src="https://img.shields.io/badge/RAG%20Studio-06B6D4?style=flat-square&logo=github&logoColor=white" alt="RAG Studio" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/karanMandhare/forest-brew">
-    <img src="https://img.shields.io/badge/Forest%20Brew-10B981?style=flat-square&logo=github&logoColor=white" alt="Forest Brew" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/karanMandhare/Location-Tracker">
-    <img src="https://img.shields.io/badge/Location%20Tracker-F59E0B?style=flat-square&logo=github&logoColor=white" alt="Location Tracker" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/karanMandhare/object-detection">
-    <img src="https://img.shields.io/badge/YOLOv8%20Sports-8B5CF6?style=flat-square&logo=github&logoColor=white" alt="Object Detection" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/karanMandhare/ANN-Classification-Churn">
-    <img src="https://img.shields.io/badge/ANN%20Churn%20Prediction-EC4899?style=flat-square&logo=github&logoColor=white" alt="ANN Churn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/karanMandhare/Movie-Review-Sentiment-IMDb-emphasizes-sentiment-classification-">
-    <img src="https://img.shields.io/badge/IMDb%20Sentiment%20NLP-F43F5E?style=flat-square&logo=github&logoColor=white" alt="IMDb Sentiment" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/karanMandhare/DSA-Leetcode-Gfg">
-    <img src="https://img.shields.io/badge/DSA%20%C2%B7%20LeetCode%20%26%20GFG-3B82F6?style=flat-square&logo=leetcode&logoColor=white" alt="DSA Practice" />
-  </a>
-</p>
-
-<br/>
-
-<img src="./assets/divider-aurora.svg" alt="" width="100%" />
-
-<br/><br/>
-
-<!-- ══════════════════ 04 · COLLABORATION & NEXT FRONTIER (TEAM PHOTO RIGHT) ══════════════════ -->
-<img src="./assets/spotlight-collab.svg" alt="04 — Collaboration and current AI exploration" width="100%" />
-
-<br/><br/>
-
-<img src="./assets/divider-aurora.svg" alt="" width="100%" />
-
-<br/><br/>
-
-<!-- ══════════════════ 05 · TECH STACK ══════════════════ -->
-<p align="left">
-  <img src="https://img.shields.io/badge/05%20%C2%B7%20TECH%20STACK%20%26%20TOOLS-0F172A?style=for-the-badge&labelColor=7C3AED&color=0F172A" alt="Tech Stack" />
-</p>
-
-<table width="100%">
+<table>
   <tr>
-    <td width="50%" valign="top">
-      <strong>Languages &amp; Core</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" height="26" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" height="26" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" height="26" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" height="26" />
-      <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" height="26" />
+    <td width="190" valign="top" align="center">
+      <img src="./assets/photos/headshot-clean.jpg" alt="Karan Mandhare" width="168" />
     </td>
-    <td width="50%" valign="top">
-      <strong>AI, ML &amp; Generative AI</strong><br/><br/>
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" height="26" />
-      <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" height="26" />
-      <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" height="26" />
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" height="26" />
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" height="26" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Full-Stack &amp; Real-Time</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" height="26" />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" height="26" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" height="26" />
-      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" height="26" />
-      <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" height="26" />
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" height="26" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>Data, Cloud &amp; DevOps</strong><br/><br/>
-      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" height="26" />
-      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" height="26" />
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" height="26" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" height="26" />
-      <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" height="26" />
-      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" height="26" />
-      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" height="26" />
+    <td valign="top">
+      <p>
+        I am a <strong>Computer Science undergraduate</strong> specializing in <strong>Artificial Intelligence &amp; Data Science</strong> at
+        <strong>Pimpri Chinchwad University, Pune</strong> (Expected May 2028 · CGPA: <code>8.42/10.0</code> · Sem 4 SGPA: <code>9.24</code>).
+      </p>
+      <p>
+        Currently working as a <strong>Software Engineering Intern</strong> building production backend services and data workflows serving <strong>10,000+ daily active users</strong>. Outside work, I focus on applied <strong>Generative AI</strong>, grounded <strong>RAG architectures</strong>, <strong>computer vision</strong>, and reliable full-stack systems.
+      </p>
+      <p>
+        <strong>Focus areas:</strong> Python &middot; Machine Learning &middot; Generative AI &middot; RAG &amp; Evaluation &middot; LangChain / LangGraph &middot; MCP &middot; Full-Stack Engineering
+      </p>
     </td>
   </tr>
 </table>
 
-<br/>
+---
 
-<img src="./assets/divider-aurora.svg" alt="" width="100%" />
+## Experience
 
-<br/><br/>
+**Software Engineering Intern, Enterprise Systems** &nbsp;|&nbsp; *University Production Portal*  
+<sub>Jan 2026 – Present &middot; Pune, India</sub>
 
-<!-- ══════════════════ 06 · GITHUB TELEMETRY ══════════════════ -->
-<p align="left">
-  <img src="https://img.shields.io/badge/06%20%C2%B7%20GITHUB%20ANALYTICS-0F172A?style=for-the-badge&labelColor=10B981&color=0F172A" alt="GitHub Analytics" />
+- Reduced database query latency from **180 ms to under 45 ms** through PostgreSQL schema design and SQL query tuning.
+- Cut production downtime by **40%** by implementing automated CI/CD pipelines with **GitHub Actions** and **Docker**.
+- Shipped backend services and data workflows in **Python**, **Java (Spring Boot)**, and **.NET** supporting **10,000+ daily active users**.
+- Built automated regression/unit test suites along with centralized logging and health monitoring to catch edge-case defects early.
+
+---
+
+## Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/karanMandhare/rag-studio">RAG Studio</a></strong><br/>
+      <sub>Multi-source Retrieval-Augmented Generation workbench</sub>
+      <p>Index multiple websites and PDFs into a pickle-free cosine FAISS store with full-document retrieval, grounded answers, automated retrieval/relevance/groundedness evaluation (including LLM-as-a-Judge), and query tracking.</p>
+      <sub><code>Python</code> &middot; <code>LangChain</code> &middot; <code>FAISS</code> &middot; <code>Streamlit</code> &middot; <code>Gemini</code> &middot; <code>Ollama</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/karanMandhare/forest-brew">Forest Brew</a></strong><br/>
+      <sub>Full-stack café &amp; order management platform</sub>
+      <p>End-to-end ordering platform featuring customizable drink modifiers, Razorpay &amp; wallet payments, real-time table reservations, SSE live order notifications, role-based dashboards, and security hardening.</p>
+      <sub><code>Next.js</code> &middot; <code>React</code> &middot; <code>TypeScript</code> &middot; <code>Prisma</code> &middot; <code>Supabase</code> &middot; <code>Razorpay</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/karanMandhare/Location-Tracker">Location Tracker</a></strong><br/>
+      <sub>Real-time high-accuracy GPS tracking system</sub>
+      <p>Delivery-grade live tracking inspired by Zomato and Swiggy — featuring React Native background tracking, server-side Kalman noise smoothing, Socket.IO streaming, offline queue sync, Redis caching, and Leaflet route replay.</p>
+      <sub><code>React Native</code> &middot; <code>Node.js</code> &middot; <code>Socket.IO</code> &middot; <code>Redis</code> &middot; <code>MongoDB</code> &middot; <code>Leaflet</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/karanMandhare/object-detection">Sports Object Detection</a></strong><br/>
+      <sub>Real-time video analytics &amp; player tracking</sub>
+      <p>Computer vision pipeline built with YOLOv8 and ByteTrack for multi-object detection, persistent ID tracking, annotated video output, structured tracking logs, and spatial movement heatmaps.</p>
+      <sub><code>Python</code> &middot; <code>YOLOv8</code> &middot; <code>ByteTrack</code> &middot; <code>OpenCV</code> &middot; <code>Heatmaps</code></sub>
+    </td>
+  </tr>
+</table>
+
+#### More Repositories
+
+| Project | Domain | Description |
+| :--- | :--- | :--- |
+| **[ANN-Classification-Churn](https://github.com/karanMandhare/ANN-Classification-Churn)** | Deep Learning | Artificial Neural Network model predicting customer churn from behavioral patterns. |
+| **[IMDb Sentiment Classification](https://github.com/karanMandhare/Movie-Review-Sentiment-IMDb-emphasizes-sentiment-classification-)** | NLP | End-to-end sentiment classification with preprocessing, feature engineering, and model comparison. |
+| **[DSA-Leetcode-Gfg](https://github.com/karanMandhare/DSA-Leetcode-Gfg)** | Algorithms | Structured Data Structures &amp; Algorithms solutions across LeetCode and GeeksforGeeks. |
+
+---
+
+## Technical Skills
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) |
+| **AI & Data Science** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-18181B?style=flat-square&logo=ollama&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) |
+| **Web & Backend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-18181B?style=flat-square&logo=socketdotio&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
+| **Data & DevOps** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+
+---
+
+## Snapshot
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./assets/photos/desk-clean.jpg" alt="Building AI and software systems" width="100%" /><br/>
+      <sub>Building AI pipelines &amp; backend services</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./assets/photos/meeting-clean.jpg" alt="Collaborating with engineering team" width="100%" /><br/>
+      <sub>Collaborating on product engineering &amp; design reviews</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=karanMandhare&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=60a5fa&icon_color=60a5fa&text_color=c9d1d9&include_all_commits=true&count_private=false" alt="GitHub Stats" />
+  &nbsp;
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karanMandhare&layout=compact&bg_color=0d1117&border_color=30363d&title_color=60a5fa&text_color=c9d1d9&langs_count=6" alt="Top Languages" />
 </p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=karanMandhare&show_icons=true&bg_color=0b1020&border_color=1e293b&title_color=38bdf8&icon_color=a78bfa&text_color=e2e8f0&include_all_commits=true&count_private=false" alt="GitHub Stats" />
-&nbsp;
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karanMandhare&layout=compact&bg_color=0b1020&border_color=1e293b&title_color=34d399&text_color=e2e8f0&langs_count=6" alt="Top Languages" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=karanMandhare&background=0d1117&border=30363d&ring=3b82f6&fire=60a5fa&currStreakNum=f0f6fc&sideNums=c9d1d9&currStreakLabel=60a5fa&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="GitHub Streak" />
+</p>
 
-<br/><br/>
+---
 
-<img src="https://streak-stats.demolab.com/?user=karanMandhare&background=0b1020&border=1e293b&ring=06b6d4&fire=f59e0b&currStreakNum=f8fafc&sideNums=e2e8f0&currStreakLabel=38bdf8&sideLabels=a78bfa&dates=94a3b8&stroke=1e293b" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=karanMandhare&bg_color=0b1020&color=e2e8f0&line=06b6d4&point=f59e0b&area=true&area_color=7c3aed&hide_border=false&custom_title=CONTRIBUTION%20ACTIVITY%20GRAPH" alt="Contribution Activity Graph" width="100%" />
-
-<br/><br/>
-
-<!-- ══════════════════ FOOTER AURORA WAVE ══════════════════ -->
-<img src="./assets/footer-aurora.svg" alt="Let's build something extraordinary — Karan Mandhare" width="100%" />
-
-</div>
+<p align="center">
+  <sub>
+    <strong>Karan Mandhare</strong> &middot; Pune, India &middot;
+    <a href="https://linkedin.com/in/karanmandhare/">LinkedIn</a> &middot;
+    <a href="https://github.com/karanMandhare">GitHub</a> &middot;
+    <a href="mailto:karan.mandhare28@gmail.com">Email</a>
+  </sub>
+</p>
