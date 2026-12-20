@@ -35,7 +35,7 @@
         <strong>Pimpri Chinchwad University, Pune</strong> (Expected May 2028 · CGPA: <code>8.42/10.0</code> · Sem 4 SGPA: <code>9.24</code>).
       </p>
       <p>
-        I am actively seeking <strong>internship opportunities</strong> in Software Engineering, AI/ML, and Data Science. My projects focus on applied <strong>Generative AI</strong>, grounded <strong>RAG architectures</strong>, <strong>computer vision</strong>, and reliable full-stack systems.
+        I am actively seeking <strong>internship opportunities</strong> in Software Engineering and Data Science. My projects focus on applied <strong>Generative AI</strong>, grounded <strong>RAG architectures</strong>, <strong>computer vision</strong>, and reliable full-stack systems.
       </p>
       <p>
         <strong>Focus areas:</strong> Python &middot; Machine Learning &middot; Generative AI &middot; RAG &amp; Evaluation &middot; LangChain / LangGraph &middot; MCP &middot; Full-Stack Engineering
@@ -135,7 +135,7 @@
 
 <p align="center">
   <a href="mailto:karan.mandhare28@gmail.com">
-    <img src="./assets/connect-card.svg" alt="Open to Software & AI/ML Internships — Karan Mandhare" width="100%" />
+    <img src="./assets/connect-card.svg" alt="Open to Software Engineering & Data Science Internships — Karan Mandhare" width="100%" />
   </a>
 </p>
 

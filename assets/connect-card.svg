@@ -24,10 +24,10 @@
 
     <!-- Main headline -->
     <text x="600" y="114" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="600" fill="#f0f6fc">
-      Open to Software &amp; AI/ML Internships
+      Open to Software Engineering Internships
     </text>
     <text x="600" y="144" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#c9d1d9">
-      Available for Software Engineering, Generative AI, Data Science &amp; Full-Stack roles.
+      Available for Software Engineering, Data Science &amp; Full-Stack roles.
     </text>
 
     <!-- Thin subtle bottom line + contact -->
