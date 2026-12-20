@@ -26,7 +26,11 @@
 
 <br/>
 
-<img src="./assets/about.svg" alt="01 — Manifesto" width="100%" />
+<img src="./assets/summary.svg" alt="01 — Professional Summary with monochrome portrait mosaic" width="100%" />
+
+<br/><br/>
+
+<img src="./assets/gallery.svg" alt="Editorial Monochrome Contact Sheet — Karan Mandhare" width="100%" />
 
 <br/><br/>
 
@@ -58,6 +62,10 @@
 
 <a href="https://github.com/karanMandhare/rag-studio">
   <img src="https://img.shields.io/badge/VIEW%20SOURCE-RAG%20STUDIO-141414?style=flat-square&logo=github&logoColor=e5e5e5&labelColor=0a0a0a" alt="View RAG Studio" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/karanMandhare/forest-brew">
+  <img src="https://img.shields.io/badge/VIEW%20SOURCE-FOREST%20BREW-141414?style=flat-square&logo=github&logoColor=e5e5e5&labelColor=0a0a0a" alt="View Forest Brew" />
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/karanMandhare?tab=repositories">
